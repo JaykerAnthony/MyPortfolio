@@ -1,5 +1,5 @@
 import { Pause, Play } from 'lucide-react';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 const trackName = 'Electronic Music Loop - CC0';
 
@@ -7,6 +7,14 @@ export function MusicControl() {
   const audioRef = useRef(null);
   const [playing, setPlaying] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
+
+  useEffect(() => {
+    const playFromEasterEgg = () => {
+      if (!playing) toggleMusic();
+    };
+    window.addEventListener('portfolio:play-music', playFromEasterEgg);
+    return () => window.removeEventListener('portfolio:play-music', playFromEasterEgg);
+  }, [playing]);
 
   const toggleMusic = async () => {
     const audio = audioRef.current;

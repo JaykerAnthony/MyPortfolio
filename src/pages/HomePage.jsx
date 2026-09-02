@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowRight, Code2, Network, PanelsTopLeft, Sparkles } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Footer } from '../components/Footer';
 import { ProcessStory } from '../components/ProcessStory';
@@ -8,13 +9,34 @@ import { projects, services } from '../data/content';
 const serviceIcons = [Code2, Network, PanelsTopLeft, Sparkles];
 
 export function HomePage() {
+  const [isAltPortrait, setIsAltPortrait] = useState(false);
+  const [isDarkMode, setIsDarkMode] = useState(false);
+  const [isRolling, setIsRolling] = useState(false);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('red-black-mode', isDarkMode);
+    return () => document.documentElement.classList.remove('red-black-mode');
+  }, [isDarkMode]);
+
+  const handlePortraitDoubleClick = () => {
+    if (isRolling) return;
+    window.dispatchEvent(new Event('portfolio:play-music'));
+    const nextPortrait = !isAltPortrait;
+    setIsRolling(true);
+    window.setTimeout(() => setIsAltPortrait(nextPortrait), 650);
+    window.setTimeout(() => setIsDarkMode(nextPortrait), 900);
+    window.setTimeout(() => {
+      setIsRolling(false);
+    }, 1800);
+  };
+
   return (
     <main id="main">
       <section id="top" className="hero-section">
         <div className="container hero-grid">
           <div className="hero-portrait" data-reveal>
-            <figure>
-              <img src="/images/joshua-portrait.webp" alt="Joshua Anthony in a black suit and white shirt" />
+            <figure className={isRolling ? 'is-rolling' : ''} onDoubleClick={handlePortraitDoubleClick}>
+              <img src={isAltPortrait ? '/images/joshua-red-portrait.jpeg' : '/images/joshua-portrait.webp'} alt="Joshua Anthony portrait" />
             </figure>
           </div>
           <div className="hero-copy">
