@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Check } from 'lucide-react';
+import { ArrowLeft, Check } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { Footer } from '../components/Footer';
 import { services } from '../data/content';
@@ -60,12 +60,6 @@ export function ServicePage() {
         </div>
       </section>
 
-      <section className="service-cta" data-cursor-light>
-        <div className="container">
-          <p>Does this match the problem in front of you?</p>
-          <a href="mailto:joshuajayakaranthony@gmail.com">Start a conversation <ArrowRight /></a>
-        </div>
-      </section>
       <Footer />
     </main>
   );

@@ -289,7 +289,7 @@ a { text-decoration: none; }
 .contact-grid { display: block; }
 .contact-grid h2 { max-width: 760px; margin: 0; font-family: var(--serif); font-size: var(--type-section); font-weight: 400; line-height: 1.1; }
 .contact-grid > p { max-width: 850px; margin: 28px 0 0; color: rgba(255,255,255,0.68); font-size: var(--type-lead); font-weight: 400; line-height: 1.6; }
-.contact-actions { width: min(760px, 100%); margin-top: 38px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.contact-actions { width: min(900px, 100%); margin-top: 38px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .contact-actions a {
   min-height: 54px; padding: 10px 15px; border: 1px solid rgba(255,255,255,0.34); border-radius: 4px;
   display: flex; align-items: center; justify-content: center; gap: 9px;
@@ -381,11 +381,6 @@ html.lightbox-open { overflow: hidden; }
 .service-deliverables li { display: flex; align-items: center; gap: 18px; padding: 23px 0; border-top: 1px solid var(--line); font-size: 18px; }
 .service-deliverables li:last-child { border-bottom: 1px solid var(--line); }
 .service-deliverables li svg { width: 20px; color: var(--sage); }
-.service-cta { padding: 90px 0; background: var(--coral); color: var(--white); }
-.service-cta .container { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
-.service-cta p { margin: 0; font-size: 14px; font-weight: 800; }
-.service-cta a { display: flex; align-items: center; gap: 16px; font-family: var(--serif); font-size: var(--type-cta); }
-.service-cta svg { width: 32px; }
 .not-found { min-height: 100vh; padding: 150px 24px 80px; display: grid; place-content: center; justify-items: start; }
 .not-found > p { color: var(--coral); font-weight: 800; }
 .not-found h1 { max-width: 760px; margin: 15px 0 35px; font-family: var(--serif); font-size: var(--type-page-title); font-weight: 400; line-height: 1.05; }
@@ -493,8 +488,6 @@ html.cursor-ready .cursor-dot, html.cursor-ready .cursor-ring { opacity: 1; }
   .service-hero-summary { font-size: var(--type-lead); }
   .service-steps ol { grid-template-columns: 1fr; }
   .service-steps li { min-height: 260px; border-left: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .service-cta .container { align-items: flex-start; flex-direction: column; }
-  .service-cta a { font-size: var(--type-cta); }
   .lightbox { padding: 18px; }
 }
 

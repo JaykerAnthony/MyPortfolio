@@ -1,4 +1,4 @@
-import { ArrowUpRight, Linkedin, Mail } from 'lucide-react';
+import { ArrowUpRight, FileText, Linkedin, Mail } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -18,6 +18,9 @@ export function Footer() {
             </a>
             <a href="mailto:joshuajayakaranthony@gmail.com?subject=Portfolio%20inquiry">
               <ArrowUpRight /> <span>Contact me</span>
+            </a>
+            <a href="/resume.pdf" target="_blank" rel="noreferrer">
+              <FileText /> <span>Resume</span>
             </a>
           </div>
         </div>
