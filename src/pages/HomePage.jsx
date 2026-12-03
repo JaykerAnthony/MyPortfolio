@@ -40,14 +40,14 @@ export function HomePage() {
             </figure>
           </div>
           <div className="hero-copy">
-            <p className="hero-kicker" data-reveal>Java backend engineer</p>
+            <p className="hero-kicker" data-reveal>FullStack Engineer</p>
             <h1>
-              <span>Backend systems for</span>
+              <span>Full stack products for</span>
               <span>work that has to</span>
               <span>stay correct.</span>
             </h1>
             <p className="hero-intro" data-reveal>
-              I build secure, resilient Java and Spring Boot services for banking, payments, and enterprise workflows.
+              I build responsive React interfaces and secure Java and Spring Boot services for banking, payments, and enterprise workflows.
             </p>
             <div className="hero-actions" data-reveal>
               <a className="button button-primary" href="#contact">Start a conversation</a>
@@ -66,7 +66,7 @@ export function HomePage() {
         <div className="container section-heading" data-reveal>
           <p className="section-kicker">Selected work</p>
           <h2>Complex underneath.<br />Clear where it matters.</h2>
-          <p>Three backend projects spanning payment workflows, concurrent aggregation, and financial validation.</p>
+          <p>Selected engineering work spanning payment workflows, concurrent aggregation, and financial validation.</p>
         </div>
         <div className="container project-grid">
           {projects.map((project, index) => <ProjectCard key={project.slug} project={project} order={index} />)}

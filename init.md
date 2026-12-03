@@ -8,7 +8,7 @@ This file is a handoff document for future implementation work. Read it before c
 - Directory: `/Users/joshuajayakaranthony/Documents/portfolio3`
 - App type: Vite single-page React portfolio
 - Visual direction: editorial, quiet, systems-oriented, with purposeful motion
-- Primary subject: Joshua Jayakar Anthony, product engineer and creative developer
+- Primary subject: Joshua Jayakar Anthony, FullStack Engineer
 - Reference direction: Adam Hickey's portfolio information architecture and type scale; this repository uses original content and implementation
 
 ## Current Truth

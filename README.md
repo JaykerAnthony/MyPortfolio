@@ -1,6 +1,6 @@
 # Joshua Anthony Portfolio
 
-An editorial portfolio for Joshua Jayakar Anthony, presented as a product engineering and creative development practice. The site is intentionally content-led: complex systems, product work, interactive experiences, and service offerings are presented through a restrained layout with motion used to guide attention.
+An editorial portfolio for Joshua Jayakar Anthony, presented as a full stack engineering practice using React, Java, and Spring Boot. The site is intentionally content-led: complex systems, product work, interactive experiences, and service offerings are presented through a restrained layout with motion used to guide attention.
 
 The visual direction is inspired by the information architecture and interaction rhythm of Adam Hickey's portfolio, but the content, data, imagery, animation system, and implementation in this repository are original.
 
@@ -22,7 +22,7 @@ The homepage is assembled in `src/pages/HomePage.jsx` and contains the following
 
 1. **Hero**
 
-   The first viewport introduces Joshua as a product engineer and creative developer. It contains the circular portrait, the main editorial headline, a short positioning statement, conversation and selected-work actions, and a three-column proof rail covering systems, products, and experiences.
+   The first viewport introduces Joshua as a FullStack Engineer. It contains the circular portrait, the main editorial headline, a short positioning statement, conversation and selected-work actions, and a three-column proof rail covering systems, products, and experiences.
 
 2. **Selected Work**
 
@@ -38,9 +38,9 @@ The homepage is assembled in `src/pages/HomePage.jsx` and contains the following
 
    Four service cards are driven by the `services` array:
 
-   - Working Product Prototype
+   - Working FullStack Prototype
    - Systems & Platform Foundation
-   - Embedded Product Engineering
+   - Embedded FullStack Engineering
    - Interactive Web Experiences
 
    Each card links to a service detail page and explains the main outcome of that engagement.
