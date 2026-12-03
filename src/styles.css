@@ -42,6 +42,7 @@ html.red-black-mode .site-nav,
 html.red-black-mode .hero-section,
 html.red-black-mode .work-section,
 html.red-black-mode .process-band,
+html.red-black-mode .contact-band,
 html.red-black-mode .service-situation,
 html.red-black-mode .service-steps,
 html.red-black-mode .service-deliverables,
@@ -334,7 +335,7 @@ a { text-decoration: none; }
 .process-counter { position: absolute; right: 0; bottom: 0; font-size: 11px; font-weight: 800; }
 
 /* Contact and footer */
-.contact-band { padding: 100px 0; background: var(--white); color: var(--ink); }
+.contact-band { padding: 100px 0; background: #e4ece2; color: var(--ink); }
 .contact-grid { display: block; }
 .contact-grid h2 { max-width: 760px; margin: 0; font-family: var(--serif); font-size: var(--type-section); font-weight: 400; line-height: 1.1; }
 .contact-grid > p { max-width: 850px; margin: 28px 0 0; color: var(--muted); font-size: var(--type-lead); font-weight: 400; line-height: 1.6; }

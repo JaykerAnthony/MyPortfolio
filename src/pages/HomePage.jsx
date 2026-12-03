@@ -20,8 +20,8 @@ export function HomePage() {
 
   const handlePortraitDoubleClick = () => {
     if (isRolling) return;
-    window.dispatchEvent(new Event('portfolio:play-music'));
     const nextPortrait = !isAltPortrait;
+    window.dispatchEvent(new Event(nextPortrait ? 'portfolio:play-music' : 'portfolio:pause-music'));
     setIsRolling(true);
     window.setTimeout(() => setIsAltPortrait(nextPortrait), 650);
     window.setTimeout(() => setIsDarkMode(nextPortrait), 900);
@@ -40,14 +40,14 @@ export function HomePage() {
             </figure>
           </div>
           <div className="hero-copy">
-            <p className="hero-kicker" data-reveal>Product engineer & creative developer</p>
+            <p className="hero-kicker" data-reveal>Java backend engineer</p>
             <h1>
-              <span>Software for</span>
-              <span>systems that got</span>
-              <span>complicated.</span>
+              <span>Backend systems for</span>
+              <span>work that has to</span>
+              <span>stay correct.</span>
             </h1>
             <p className="hero-intro" data-reveal>
-              I turn distributed services, operational workflows, and ambitious interactive ideas into products people can understand and trust.
+              I build secure, resilient Java and Spring Boot services for banking, payments, and enterprise workflows.
             </p>
             <div className="hero-actions" data-reveal>
               <a className="button button-primary" href="#contact">Start a conversation</a>
@@ -56,9 +56,9 @@ export function HomePage() {
           </div>
         </div>
         <div className="container proof-rail" data-reveal>
-          <div><strong>Systems</strong><span>Service boundaries made explicit</span></div>
-          <div><strong>Products</strong><span>Workflows designed around decisions</span></div>
-          <div><strong>Experiences</strong><span>Motion and 3D with a clear purpose</span></div>
+          <div><strong>APIs</strong><span>50+ backend services production-onboarded</span></div>
+          <div><strong>Scale</strong><span>Services supporting 10K+ daily requests</span></div>
+          <div><strong>Delivery</strong><span>Secure, tested, and production-aware</span></div>
         </div>
       </section>
 
@@ -66,14 +66,14 @@ export function HomePage() {
         <div className="container section-heading" data-reveal>
           <p className="section-kicker">Selected work</p>
           <h2>Complex underneath.<br />Clear where it matters.</h2>
-          <p>Three projects spanning distributed systems, operational tooling, and cinematic interaction.</p>
+          <p>Three backend projects spanning payment workflows, concurrent aggregation, and financial validation.</p>
         </div>
         <div className="container project-grid">
           {projects.map((project, index) => <ProjectCard key={project.slug} project={project} order={index} />)}
         </div>
       </section>
 
-      <section id="services" className="services-band" data-cursor-light>
+      <section id="services" className="services-band">
         <div className="container section-heading light" data-reveal>
           <p className="section-kicker">Ways to work together</p>
           <h2>Bring me the part<br />that refuses to simplify.</h2>

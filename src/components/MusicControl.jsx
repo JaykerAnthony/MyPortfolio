@@ -12,8 +12,15 @@ export function MusicControl() {
     const playFromEasterEgg = () => {
       if (!playing) toggleMusic();
     };
+    const pauseFromEasterEgg = () => {
+      if (playing) toggleMusic();
+    };
     window.addEventListener('portfolio:play-music', playFromEasterEgg);
-    return () => window.removeEventListener('portfolio:play-music', playFromEasterEgg);
+    window.addEventListener('portfolio:pause-music', pauseFromEasterEgg);
+    return () => {
+      window.removeEventListener('portfolio:play-music', playFromEasterEgg);
+      window.removeEventListener('portfolio:pause-music', pauseFromEasterEgg);
+    };
   }, [playing]);
 
   const toggleMusic = async () => {
